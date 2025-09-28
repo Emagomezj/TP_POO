@@ -2,10 +2,10 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  */
 
-package com.mycompany.tp.poo;
+package tp_poo;
 
 import factory.UsuarioFactory;
-import com.mycompany.tp.poo.models.Empleado;
+import models.Empleado;
 /**
  *
  * @author Emanuel

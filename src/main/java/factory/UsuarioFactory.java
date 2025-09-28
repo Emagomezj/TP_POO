@@ -3,7 +3,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 package factory;
-import com.mycompany.tp.poo.models.Empleado;
+import models.Empleado;
 /**
  *
  * @author Emanuel
