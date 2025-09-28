@@ -2,7 +2,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  */
 
-package tp_poo;
+package poo;
 
 import factory.UsuarioFactory;
 import models.Empleado;
